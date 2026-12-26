@@ -1,2 +1,9 @@
-# Seva-Dutta.github.io
-Personal portfolio website of Sevabrata Dutta, a B.Tech AI &amp; ML student, showcasing projects, skills, certifications and education.
+# Sevabrata Dutta | Portfolio
+My interactive portfolio website, built with HTML, CSS and JavaScript.
+
+- Filter projects by skill
+- Slide through project walkthroughs
+- Browse certifications, training and education
+- Share the site with one click
+
+Live site: https://seva-dutta.github.io
