@@ -6,4 +6,4 @@ My interactive portfolio website, built with HTML, CSS and JavaScript.
 - Browse certifications, training and education
 - Share the site with one click
 
-Live site: https://seva-dutta.github.io
+Live site: https://sevabrata-dutta.github.io/Seva-Dutta.github.io/
